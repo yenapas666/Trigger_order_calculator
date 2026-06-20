@@ -31,7 +31,7 @@ Ensure you have Python installed on your machine.
 Launch the Streamlit application with the following command:
 
 ```bash
-streamlit run app.py
+streamlit run trigger_order-calculator.py
 ```
 
 Once running, open your browser to the address provided (usually `http://localhost:8501`).
